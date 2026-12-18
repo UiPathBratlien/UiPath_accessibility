@@ -1,0 +1,6 @@
+{
+  "Name": "Cisa 508c",
+  "ProjectType": "Tests",
+  "Description": "Test Automation Project",
+  "MainFile": "Main.xaml"
+}

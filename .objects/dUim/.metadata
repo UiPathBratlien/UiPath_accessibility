@@ -1,0 +1,13 @@
+﻿{
+  "Name": "CISA",
+  "Description": "Cybersecurity and Infrastructure Security Agency public website (www.cisa.gov)",
+  "Type": "App",
+  "Id": "dUimD9YlmEWwUchw59G8mA",
+  "Reference": "WoLpWZS7z0eNNTgsBaGgzg/dUimD9YlmEWwUchw59G8mA",
+  "Created": "2026-12-17T21:36:27.3185266Z",
+  "Updated": "2026-12-17T21:36:27.3185266Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

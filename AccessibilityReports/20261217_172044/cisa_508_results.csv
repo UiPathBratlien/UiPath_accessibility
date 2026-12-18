@@ -1,0 +1,6 @@
+Index,Url,Status,Violations,Passes,Incomplete,Inapplicable,Error
+1,"https://www.cisa.gov/",FAIL,2,47,2,40,
+2,"https://www.cisa.gov/news-events/alerts/2022/04/20/russian-state-sponsored-and-criminal-cyber-threats-critical-infrastructure",FAIL,2,50,2,38,
+3,"https://www.cisa.gov/news-events/cybersecurity-advisories/aa18-337a",FAIL,1,50,2,38,
+4,"https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-024a",FAIL,1,50,2,38,
+5,"https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-122a",FAIL,1,50,2,38,

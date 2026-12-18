@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://staging.uipath.com/uipathlabstestcloud/playground/testmanager_",
+  "defaultProject": {
+    "id": "1d548f23-4e43-0c00-b1bc-0b4a7f0349ad",
+    "name": "Bratlien_Cisa",
+    "key": "BCISA"
+  }
+}
