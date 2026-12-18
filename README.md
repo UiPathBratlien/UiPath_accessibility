@@ -112,3 +112,5 @@ uip rpa publish <output-folder>/Cisa.508c.<version>.nupkg   # goes to the tenant
 - Accessibility Check covers what axe-core can test automatically; manual 508 review is still
   needed for items reported as *Incomplete*.
 - The workflow has 40 activities, above the analyzer's 30 recommendation (warning only).
+
+Sample Report AccessibilityReport-BCISA_1-2026-12-17_18-53-22 of results in test manager
